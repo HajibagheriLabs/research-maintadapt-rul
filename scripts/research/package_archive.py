@@ -97,7 +97,7 @@ def readme(counts: dict[str, dict[str, int]], commit: str, smoke: bool) -> str:
 {note}Predictions of every fit of the pre-registered study "Do remaining-useful-life
 leaderboards predict maintenance value?" (pre-registration: https://osf.io/mh9zy,
 DOI 10.17605/OSF.IO/MH9ZY), packaged by `make research-package` at commit {commit} of
-https://github.com/HajibagheriLabs/research-maintadapt-rul. Archive DOI: ZENODO-DOI-PLACEHOLDER.
+https://github.com/HajibagheriLabs/research-maintadapt-rul. Archive DOI: 10.5281/zenodo.25683460.
 Licence: CC BY 4.0 (LICENSE_ARCHIVE.md). The code that wrote and reads it is MIT-licensed in the
 repository.
 
@@ -166,7 +166,7 @@ The predictions, sidecars and design files in this package are licensed under th
 Commons Attribution 4.0 International licence (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
 
-Cite the archive DOI (ZENODO-DOI-PLACEHOLDER) and the repository's CITATION.cff. The C-MAPSS and
+Cite the archive DOI (10.5281/zenodo.25683460) and the repository's CITATION.cff. The C-MAPSS and
 N-CMAPSS data the models were trained on are NASA's and are not included.
 """
 

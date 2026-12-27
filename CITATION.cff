@@ -18,10 +18,10 @@ authors:
     orcid: "https://orcid.org/0009-0002-5404-911X"
 repository-code: "https://github.com/HajibagheriLabs/research-maintadapt-rul"
 license: MIT
-doi: "10.5281/zenodo.ZENODO-DOI-PLACEHOLDER"
+doi: "10.5281/zenodo.25683460"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.ZENODO-DOI-PLACEHOLDER"
+    value: "10.5281/zenodo.25683460"
     description: Prediction archive (CC BY 4.0)
   - type: doi
     value: "10.17605/OSF.IO/MH9ZY"

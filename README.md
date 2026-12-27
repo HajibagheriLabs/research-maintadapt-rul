@@ -129,7 +129,7 @@ tagged version. The fitting targets resume where they stopped.
 
 ## Prediction archive
 
-The predictions of every fit are archived at ZENODO-DOI-PLACEHOLDER (CC BY 4.0), packaged by
+The predictions of every fit are archived at https://doi.org/10.5281/zenodo.25683460 (CC BY 4.0), packaged by
 `make research-package` with the folds, the pool, the data manifest and SHA-256 checksums
 (`README_ARCHIVE.md` inside the package describes it). Each fit is one Parquet file and one JSON
 sidecar, `archive/<fleet>/<family>/<config_id>/r<repeat>_f<fold>.parquet`, with one row per cycle
