@@ -4,7 +4,7 @@
 
 99 units pooled from the readable sub-datasets (`reports/research/ncmapss/inspection.md`), cap 50, 113 configurations. Primary setting: K = 10, L = 10 flights, rule R1, validation-tuned thresholds. Leaderboard RMSE is the RMSE over every flight of a fit's outer_test units against the capped truth, averaged over fits; jitter uses the same units. 2,000 bootstrap replicates draw the units once for D and the accuracy metrics alike; percentile 95% intervals (DECISIONS.md, N-CMAPSS).
 
-Sources: `runs/research/derived/archive_ncmapss/NCMAPSS/` (make research-ncmapss-derived); written by make research-ncmapss-report at commit 867f2e4a6a051ce293e5d2e7f77bac818b4438c8+dirty.
+Sources: `runs/research/derived/archive_ncmapss/NCMAPSS/` (make research-ncmapss-derived); written by make research-ncmapss-report at commit 374fa8d06b9108f0ec18aa4f7e1f61e34bf51f5b.
 
 | endpoint | estimate [95% interval] |
 |---|---|
